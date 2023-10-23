@@ -11,5 +11,5 @@ The environment for developing and exploring AsmOSx86 consists of the following 
 
 Using the AsmOSx86 DevOps environment, we can
 1. Change to Kernel.asm
-2. Run BuildIt.bat immediately see our changes
+2. Run BuildIt.bat and immediately see our changes
 
