@@ -1,5 +1,3 @@
-# VirtualBox
-
 See the wiki page on [VirtualBox](https://en.wikipedia.org/wiki/VirtualBox) for more information.
 
 VirtualBox, running [FreeDOS](https://en.wikipedia.org/wiki/FreeDOS), is used **ONLY** to run the [DEBUG](https://en.wikipedia.org/wiki/Debug_(command)) command. The DEBUG command is used **ONLY** to write the [Boot Sector](https://en.wikipedia.org/wiki/Boot_sector) to the floppy image.
