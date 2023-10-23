@@ -6,3 +6,4 @@ Setting up the Developement and Execution Environment for AsmOSx86. You will nee
 * [[NASM]] is the assembler.
 * [[Bochs]] is IA-32 (x86) PC emulator used to test the OS.
 * [[DOSBox]] is a DOS-emulator.
+* [[VirtualBox]] running [FreeDOS](https://en.wikipedia.org/wiki/FreeDOS).
