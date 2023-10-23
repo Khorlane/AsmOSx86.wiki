@@ -1,6 +1,4 @@
-# DevOps 
-
-A means for improving and shortening the systems development life cycle. 
+DevOps - a means for improving and shortening the systems development life cycle. 
 
 The environment for developing and exploring AsmOSx86 consists of the following components:
 * [[NASM]] is the assembler.
