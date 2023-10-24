@@ -4,7 +4,7 @@ This module relies very heavily on the BIOS to read the floppy, print messages, 
 
 After loading `Kernel.bin` a jump is made to the `Kernel.bin` entry point and `Kernel.bin` begins execution.
 
-`Boot2.bin' preforms these additional critical function that establishes the operating environment for AsmOSx86.
+List of functions that `Boot2.bin' performs to establish the operating environment for AsmOSx86.
 * installs Global Descriptor Table (GDT)
 * enables the A20 line
 * loads the kernel from floppy into low memory
@@ -12,7 +12,6 @@ After loading `Kernel.bin` a jump is made to the `Kernel.bin` entry point and `K
 * switches from 16 bit to 32 bit addressing
 * copies the kernel to high memory
 * jumps to the kernel
-
 
 For quick reference, here are links to the other interrupts used in this module.
 | Function            | Interrupt | Link                                                                              |
