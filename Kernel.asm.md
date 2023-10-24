@@ -1,9 +1,11 @@
 # Kernel
 Main functions:
 * Sets data segment and stack registers
-* Installs Interrupt Descriptor Table
+* Installs [Interrupt Descriptor Table](https://en.wikipedia.org/wiki/Interrupt_descriptor_table)
 * Clears the screen
 * Prints AsmOSx86 version message
-* Initializes the 8259 PIC
+* Initializes the [8259 PIC](https://en.wikipedia.org/wiki/Intel_8259)
 * Sets timer IDT, halts, waits for timer interrupt to fire
-* Enters a loop that prints keyboard scan codes until `Q` is pressed
+* Enters a loop that prints keyboard [scancodes](https://en.wikipedia.org/wiki/Scancode) until `Q` is pressed
+
+
