@@ -1,1 +1,1 @@
-`Boot2.bin` uses BIOS INT 13h to read Boot2.bin into memory and jumps to the Boot2.bin entry point
+`Boot2.bin` uses BIOS INT 13h to read `Kernel.bin` into memory and jumps to the `Kernel.bin` entry point
