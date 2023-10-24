@@ -1,4 +1,4 @@
-See the wiki page on [Boot Sector](https://en.wikipedia.org/wiki/Boot_sector) and [First Stage Bootloader](https://en.wikipedia.org/wiki/Bootloader#First-stage_boot_loader)for more information.
+See the wiki page on [Boot Sector](https://en.wikipedia.org/wiki/Boot_sector) and [First Stage Bootloader](https://en.wikipedia.org/wiki/Bootloader#First-stage_boot_loader) for more information.
 
 Boot1.asm is the Boot Sector for AsmOSx86. Boot1.bat will invoke NASM and produce Boot1.bin which is **exactly** 512 bytes long.
 
