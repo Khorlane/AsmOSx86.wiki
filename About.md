@@ -1,10 +1,10 @@
 AsmOSx86 is a 32-bit x86 [hobbyist operating system](https://en.wikipedia.org/wiki/Hobbyist_operating_system) written entirely in x86 assembler with a [386](https://en.wikipedia.org/wiki/I386) target execution environment.
 
-#AsmOSx86 - What it is
+# AsmOSx86 - What it is
 * From scratch, simple
 * Roll your own bootloader
 * Code that intends to be easy to explore, change, break
-#AsmOSx86 - What it is NOT
+# AsmOSx86 - What it is NOT
 * A re-write of *nix
 * Innovative
 * A complete OS
