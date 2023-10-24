@@ -1,4 +1,4 @@
-AsmOSx86 is 32-bit x86 [hobbyist operating system](https://en.wikipedia.org/wiki/Hobbyist_operating_system) written entirely in x86 assembler with a [386](https://en.wikipedia.org/wiki/I386) target execution environment.
+AsmOSx86 is a 32-bit x86 [hobbyist operating system](https://en.wikipedia.org/wiki/Hobbyist_operating_system) written entirely in x86 assembler with a [386](https://en.wikipedia.org/wiki/I386) target execution environment.
 # Characteristics
 * [32-bit](https://en.wikipedia.org/wiki/32-bit_computing)
 * [Protected Mode](https://en.wikipedia.org/wiki/I386)
