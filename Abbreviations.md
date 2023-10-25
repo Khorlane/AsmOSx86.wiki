@@ -1,9 +1,11 @@
 **Prefixes**
-Kb - Keyboard Driver
-Tv - Text Video Driver
-Mm - Memory Management
-Ts - Task Scheduler
-Cs - Constant
+| Abbr | Meaning              |
+| ---- | -------------------- |
+| Kb   | Keyboard Driver      |
+| Tv   | Text Video Driver    |
+| Mm   | Memory Management    |
+| Ts   | Task Scheduler       |
+| Cs   | Constant             |
 
 **Common**
 | Abbr | Meaning              |
