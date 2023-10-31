@@ -1,7 +1,27 @@
-# Components
-| Component Prefix    | Full Component Name |
-| --------------------| ------------------- |
-| Kb                  | Keyboard Driver     |
-| Tv                  | Text Video Driver   |
-| Mm                  | Memory Management   |
-| Ts                  | Task Scheduler      |
+# Overview
+For organizational and readability reasons AsmOSx86 uses prefixes and abbreviations. 
+
+# Prefixes
+As one might suspect, these are place first in order to indicate a type or group of tightly couple components.
+| Prefix    | Meaning              |
+| ----------| ---------------------|
+| Kb        | Keyboard Driver      |
+| Tv        | Text Video Driver    |
+| Mm        | Memory Management    |
+| Ts        | Task Scheduler       |
+| p         | Pointer (an address) |
+# The preference is to NOT abbreviate, but instead spell it out. For example, `HeadsPerCylinder` instead of `HdCyl` or the like. But some names or parts of a name are used so often that it makes sense to have a standard abbreviation. An example of this case is `Message` which is always abbreviated as `Msg`.
+| Abbreviation | Spelled Out |
+| -------------| ------------|
+| Adr          | Address     |
+| Attr         | Attribute   |
+| Calc         | Calculate   |
+| Char         | Character   |
+| Col          | Column      |
+| Desc         | Description |
+| Dir          | Directory   |
+| Mem          | Memory      |
+| Msg          | Message     |
+| Str          | String      |
+| Tot          | Total       |
+| Vid          | Video       |
