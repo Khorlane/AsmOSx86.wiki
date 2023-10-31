@@ -21,6 +21,7 @@ The preference is to NOT abbreviate, but instead spell it out. For example, `Hea
 | Col          | Column      |
 | Desc         | Description |
 | Dir          | Directory   |
+| Fore         | Foreground  |
 | Mem          | Memory      |
 | Msg          | Message     |
 | Str          | String      |
