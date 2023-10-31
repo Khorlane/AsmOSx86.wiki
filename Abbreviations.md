@@ -10,7 +10,8 @@ As one might suspect, these are place first in order to indicate a type or group
 | Mm        | Memory Management    |
 | Ts        | Task Scheduler       |
 | p         | Pointer (an address) |
-# The preference is to NOT abbreviate, but instead spell it out. For example, `HeadsPerCylinder` instead of `HdCyl` or the like. But some names or parts of a name are used so often that it makes sense to have a standard abbreviation. An example of this case is `Message` which is always abbreviated as `Msg`.
+# Abbreviations 
+The preference is to NOT abbreviate, but instead spell it out. For example, `HeadsPerCylinder` instead of `HdCyl` or the like. But some names or parts of a name are used so often that it makes sense to have a standard abbreviation. An example of this case is `Message` which is always abbreviated as `Msg`.
 | Abbreviation | Spelled Out |
 | -------------| ------------|
 | Adr          | Address     |
