@@ -22,8 +22,11 @@ The preference is to NOT abbreviate, but instead spell it out. For example, `Hea
 | Desc         | Description |
 | Dir          | Directory   |
 | Fore         | Foreground  |
+| Hex          | Hexidecimal |
 | Mem          | Memory      |
 | Msg          | Message     |
 | Str          | String      |
+| Sz           | Size        |
 | Tot          | Total       |
 | Vid          | Video       |
+| Xlate        | Translate   |
