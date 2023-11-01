@@ -1,5 +1,5 @@
 # Overview
-For organizational and readability reasons AsmOSx86 uses prefixes and abbreviations. 
+For organizational and readability reasons AsmOSx86 has a standard set of prefixes and abbreviations. 
 
 # Prefixes
 As one might suspect, these are place first in order to indicate a type or group of tightly couple components.
