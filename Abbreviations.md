@@ -2,7 +2,7 @@
 For organizational and readability reasons AsmOSx86 has a standard set of prefixes and abbreviations. 
 
 # Prefixes
-As one might suspect, these are place first in order to indicate a type or group of tightly couple components.
+As one might suspect, these are place first, in order to indicate a type or a group of tightly couple components.
 | Prefix    | Meaning              |
 | ----------| ---------------------|
 | Kb        | Keyboard Driver      |
