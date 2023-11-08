@@ -1,7 +1,7 @@
 # AsmOSx86
 
 * [[About]] - Overview of the AsmOSx86 project
-* [[DevOps]] - supporting programs that need to be installed
+* [[DevOps]] - List of programs that need to be installed
 * [[Boot Sector]] - Stage 1 of bootloader
 * [[Kernel Loader]] - Stage 2 of bootloader
 * [[Kernel]] - AsmOSx86
