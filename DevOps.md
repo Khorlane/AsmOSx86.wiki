@@ -3,8 +3,8 @@ DevOps - a means for improving and shortening the systems development life cycle
 The environment for developing and exploring AsmOSx86 consists of the following components:
 * [Microsoft Windows](https://en.wikipedia.org/wiki/Microsoft_Windows)
 * [[NASM]] - the assembler.
-* [[Bochs]] - an IA-32 (x86) PC emulator used to test the OS.
-* [[DOSBox]] - a DOS-emulator.
+* [[Bochs]] - IA-32 (x86) PC emulator used to test the OS.
+* [[DOSBox]] - DOS-emulator.
 * [[VirtualBox]] running [FreeDOS](https://en.wikipedia.org/wiki/FreeDOS).
 
 Using the AsmOSx86 DevOps environment, we can
