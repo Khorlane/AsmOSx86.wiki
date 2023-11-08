@@ -15,5 +15,5 @@ It may seem strange that there is duplication of functionality in the tools sele
 * Bochs and VirtualBox
 * DOSBox and FreeDOS
 
-The VirtualBox / FreeDOS combo is ONLY used to write the Boot1.bin to the Boot Sector on the floppy. Feel free to accomplish the task by any other means, in which case, VirtualBox and FreeDOS are not needed.
+The VirtualBox / FreeDOS combo is ONLY used to write the Boot1.bin to the Boot Sector on the floppy. Feel free to accomplish this task by any other means, in which case, VirtualBox and FreeDOS are not needed.
 
