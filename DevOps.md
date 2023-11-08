@@ -13,8 +13,9 @@ Using the AsmOSx86 DevOps environment, we can
 
 # Notes
 It may seem strange that there is duplication of functionality in the tools selected. For example
-* Bochs and VirtualBox
-* DOSBox and FreeDOS
+* Bochs and VirtualBox are both [Virtual Machines](https://en.wikipedia.org/wiki/Virtual_machine)
+* DOSBox is a virtual machine AND has some basic DOS commands
+* FreeDOS provide a completes [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS)-compatible environment including the DEBUG command
 
 DOSBox and Bochs are used to copy the Kernel to the floppy and then run it.
 
