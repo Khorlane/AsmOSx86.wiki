@@ -1,4 +1,4 @@
-DevOps - a means for improving and shortening the systems development life cycle. 
+DevOps - a means for improving and shortening the systems development life cycle.
 
 # Tools
 
