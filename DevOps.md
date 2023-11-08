@@ -7,9 +7,9 @@ The environment for developing and exploring AsmOSx86 consists of the following 
 * [[DOSBox]] - DOS-emulator.
 * [[VirtualBox]] running [FreeDOS](https://en.wikipedia.org/wiki/FreeDOS).
 
-Using the AsmOSx86 DevOps environment, we can
+Leveraging the AsmOSx86 DevOps environment
 1. Make a change to Kernel.asm
-2. Run BuildIt.bat and **immediately** see our changes
+2. Run BuildIt.bat and **immediately** see the result of the changes
 
 # Notes
 It may seem strange that there is duplication of functionality in the tools selected. For example
