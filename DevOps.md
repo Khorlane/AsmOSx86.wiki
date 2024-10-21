@@ -11,7 +11,7 @@ The environment for developing and exploring AsmOSx86 consists of the following 
 
 # Leveraging the AsmOSx86 DevOps Environment
 1. Make a change to Kernel.asm
-2. Run BuildIt.bat and **immediately** see the result of the changes
+2. Run BuildKernelAndRun.bat and **immediately** see the result of the changes
 
 # Notes
 It may seem strange that there is duplication of functionality in the tools selected. For example
