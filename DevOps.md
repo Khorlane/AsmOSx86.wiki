@@ -23,5 +23,5 @@ DOSBox copies the Kernel to the floppy
 
 Bochs boots up using the floppy, starting AsmOSx86
 
-VirtualBox and FreeDOS is ONLY used to write the Boot1.bin to the Boot Sector on the floppy. Feel free to accomplish this task by any other means, in which case, VirtualBox and FreeDOS are not needed.
+VirtualBox and FreeDOS are ONLY used to write the Boot1.bin to the Boot Sector on the floppy. Feel free to accomplish this task by any other means, in which case, VirtualBox and FreeDOS are not needed.
 
