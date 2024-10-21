@@ -16,9 +16,9 @@ Here are the detailed instructions on how to create `floppy.img` and write `Boot
 
 ## Format the floppy
 - Start Virtual Box
-  - with FreeDos
+  - with FreeDOS
   - with floppy.img assigned to the Floppy Device
-- From the FreeDos command prompt
+- From the FreeDOS command prompt
 
   `C:\> format a:`
 - The format command might complain about the floppy, saying stuff like:
@@ -47,9 +47,9 @@ Here are the detailed instructions on how to create `floppy.img` and write `Boot
 
 ## Write the Boot Sector using Debug
 - Start Virtual Box
-  - with FreeDos
+  - with FreeDOS
   - with `floppy.img` assigned to the Floppy Device
-- From the FreeDos command prompt
+- From the FreeDOS command prompt
   - Start Debug and load Boot1.bin into memory
 
     `C:\> Debug A:Boot1.bin`
