@@ -19,7 +19,9 @@ It may seem strange that there is duplication of functionality in the tools sele
 * DOSBox is also a virtual machine has some basic DOS commands built-in
 * FreeDOS provide a completes [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS)-compatible environment including the [DEBUG](https://en.wikipedia.org/wiki/Debug_(command)) command
 
-DOSBox and Bochs are used to copy the Kernel to the floppy and then run it.
+DOSBox copies the Kernel to the floppy
+
+Bochs boots up using the floppy, starting AsmOSx86
 
 VirtualBox and FreeDOS is ONLY used to write the Boot1.bin to the Boot Sector on the floppy. Feel free to accomplish this task by any other means, in which case, VirtualBox and FreeDOS are not needed.
 
