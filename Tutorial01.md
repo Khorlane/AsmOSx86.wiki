@@ -1,4 +1,4 @@
-## 🧠 Boot1
+# Boot1
 
 This is the boot sector for **AsmOSx86**. The source code file `Boot1.asm` is available in the repository.
 
