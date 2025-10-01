@@ -5,7 +5,10 @@ It is important to set expectations for AsmOSx86 by telling you what it is NOT. 
 Windows 11, there are a few parts of the tutorial where it matters. But for most part this tutorial is Host OS agnostic.
 
 # Target Environment
-i386 was the first Intel 32-bit processor
+i386 was the first Intel 32-bit processor, marking it a significant evolution in the [x86](https://en.wikipedia.org/wiki/X86) microarchitecture. It is the third-generation x86 architecture [microprocessor](https://en.wikipedia.org/wiki/Microprocessor) developed jointly by [AMD](https://en.wikipedia.org/wiki/AMD), [IBM](https://en.wikipedia.org/wiki/IBM) and [Intel](https://en.wikipedia.org/wiki/Intel).
+
+# Tools Needed
+You're probably surprised to find that you will need an assembler! 😆 This tutorial uses NASM
 
 ---
 ◀️ [Tutorial00](Tutorial00)  [🏠 Tutorial](Tutorial)  [Tutorial01 ▶️](Tutorial01)
