@@ -24,6 +24,6 @@ So how does `boot1` get started? When a PC is powered on, the BIOS (Basic Input/
 Don't forget, as we dive deeper into the technical jargon of OSDEV, if you see something that is not explained in-depth or you are unsure of your understanding, google it or ask ChatGPT. 
 
 ---
-◀️ [Tutorial00](Tutorial00)  [🏠 Tutorial](Tutorial)  [Tutorial01 ▶️](Tutorial01)
+[◀️ Tutorial00](Tutorial00)  [🏠 Tutorial](Tutorial)  [Tutorial01 ▶️](Tutorial01)
 
 ---
