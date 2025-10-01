@@ -8,7 +8,9 @@ Windows 11, there are a few parts of the tutorial where it matters. But for most
 i386 was the first Intel 32-bit processor, marking it a significant evolution in the [x86](https://en.wikipedia.org/wiki/X86) microarchitecture. It is the third-generation x86 architecture [microprocessor](https://en.wikipedia.org/wiki/Microprocessor) developed jointly by [AMD](https://en.wikipedia.org/wiki/AMD), [IBM](https://en.wikipedia.org/wiki/IBM) and [Intel](https://en.wikipedia.org/wiki/Intel).
 
 # Tools Needed
-You're probably surprised to find that you will need an assembler! 😆 This tutorial uses NASM
+You're probably surprised to find that you will need an assembler! 😆 This tutorial uses **NASM** to generate flat binary files meaning that they consist solely of the compiled machine instructions and data, directly representing the program's memory image.
+
+You will need something to emulate a real i386 computer. This tutorial uses **Bochs**, a highly portable open-source IA-32 (x86) PC emulator written in C++, that runs on most popular platforms. It includes emulation of the Intel x86 CPU, common I/O devices, and a custom BIOS. Bochs can be compiled to emulate many different x86 CPUs, from early 386 to the most recent x86-64 Intel and AMD processors which may even not reached the market yet.
 
 ---
 ◀️ [Tutorial00](Tutorial00)  [🏠 Tutorial](Tutorial)  [Tutorial01 ▶️](Tutorial01)
