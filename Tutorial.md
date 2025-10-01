@@ -1,7 +1,9 @@
 # Introduction: Building an Operating System from the Bare Metal
 
-Welcome to **AsmOSx86**, a handcrafted operating system built from the ground up in x86 assembly. This tutorial is not just about writing code — it’s about understanding the machine beneath your fingertips. We’ll walk through every byte, every sector, and every interrupt with precision, clarity, and purpose.
+Welcome to **AsmOSx86**, a handcrafted operating system built from the ground up in x86 assembly. This tutorial is not just about writing code — it’s about understanding the machine beneath your fingertips. We’ll walk through the bootloader, writing directly to video memory, getting keyboard input, and interrupts with precision, clarity, and purpose.
 
-**AsmOSx86** is designed for those who want full control over the boot process, memory layout, and hardware interactions. Whether you're fascinated by BIOS routines, scan code decoding, or protected mode transitions, this guide will help you build a real, bootable OS — starting with a raw floppy image and ending with a kernel that speaks directly to the hardware.
+**AsmOSx86** is built for developers who want deterministic control over every stage of system startup. You'll write a bootloader that directly interfaces with BIOS interrupts, manage segment registers and memory maps manually, and transition into protected mode without relying on external toolchains or runtime environments. Each module — from boot sector to kernel — is crafted in pure x86 assembly, giving you full authority over instruction flow, binary layout, and hardware initialization. This tutorial emphasizes precision, reproducibility, and low-level insight, equipping you to understand the fundamentals of an x86 operating system.
 
-> No C libraries. No abstractions. Just you, the CPU, and the metal.
+> No C libraries. No abstractions. Just you, x86 assembly, and the bare metal.
+
+The goal of this tutorial is to present functional examples of foundational OS components, with an emphasis on clarity and simplicity. Each module includes working assembly code alongside a step-by-step breakdown of how it’s built, injected, and executed. By experimenting with these components — even deliberately breaking them — you’ll gain insight into how the system behaves, how to debug failures, and how to evolve AsmOSx86 into something uniquely your own. 
