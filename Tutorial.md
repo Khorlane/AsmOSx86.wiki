@@ -11,4 +11,4 @@ The goal of this tutorial is to present functional examples of foundational OS c
 
 What follows is a series of tutorials that walk you through each stage of building AsmOSx86 from the ground up. Staying true to the bare-metal philosophy, we begin where memory begins — at address zero — with [[Tutorial00]].
 
-◀️ [Tutorial04](Tutorial04)  [🏠 Home](Home)  [Tutorial06 ▶️](Tutorial06)
+◀️ [Tutorial04](Tutorial04)  [🏠 Tutorial](Tutorial Home)  [Tutorial06 ▶️](Tutorial06)
