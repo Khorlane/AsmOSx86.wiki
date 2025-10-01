@@ -8,7 +8,7 @@ Windows 11, there are a few parts of the tutorial where it matters. But for most
 i386 was the first Intel 32-bit processor, marking it a significant evolution in the [x86](https://en.wikipedia.org/wiki/X86) microarchitecture. It is the third-generation x86 architecture [microprocessor](https://en.wikipedia.org/wiki/Microprocessor) developed jointly by [AMD](https://en.wikipedia.org/wiki/AMD), [IBM](https://en.wikipedia.org/wiki/IBM) and [Intel](https://en.wikipedia.org/wiki/Intel).
 
 # Tools Needed
-This is an overview of the tools needed to build and execute AsmOSx86. As the tutorials progress, there will be more details on when and how to use these tools.
+This is an overview of the tools needed to build and execute AsmOSx86. As the tutorials progress, there will be more details concerning when and how to use these tools.
 
 You're probably surprised to find that you will need an assembler! 😆 This tutorial uses **NASM** to generate flat binary files meaning that they consist solely of the compiled machine instructions and data, directly representing the program's memory image.
 
