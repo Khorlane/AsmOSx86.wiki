@@ -10,3 +10,5 @@ Welcome to **AsmOSx86**, a handcrafted operating system built from the ground up
 The goal of this tutorial is to present functional examples of foundational OS components, with an emphasis on clarity and simplicity. Each module includes working assembly code alongside a step-by-step breakdown of how it’s built, injected, and executed. By experimenting with these components — even deliberately breaking them — you’ll gain insight into how the system behaves, how to debug failures, and how to evolve AsmOSx86 into something uniquely your own. 
 
 What follows is a series of tutorials that walk you through each stage of building AsmOSx86 from the ground up. Staying true to the bare-metal philosophy, we begin where memory begins — at address zero — with [[Tutorial00]].
+
+◀️ [Tutorial04](Tutorial04)  [🏠 Home](Home)  [Tutorial06 ▶️](Tutorial06)
