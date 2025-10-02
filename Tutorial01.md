@@ -19,19 +19,27 @@ Navigate to `https://www.nasm.us/` and click on Download (menu at top of the pag
 > ⚠️ **Caution:**  
 > Always be careful when downloading and installing software from the internet. Stick to official sources or trusted repositories to avoid malware, corrupted files, or malicious installers. Never run executables from unknown origins, and verify checksums when available. Your system’s security — and your project’s integrity — depend on it.
 
-## Boot1
+## Assemble Boot1
 This is the boot sector for **AsmOSx86**. The source code file `Boot1.asm` is available in the repository.
 
-To assemble it using NASM, run:
+To assemble Boot1 using NASM, run this command:
 
 ```bash
 nasm -f bin Boot1.asm -o Boot1.bin -l Boot1.lst
 ```
 
-## Boot1 Details
-There are number of things about a Boot Sector program that **MUST** be just as you see in `Boot1.asm`. Most of these are noted in the code, but we'll cover them again for emphasis. The `BIOS Parameter Block`(BPB) **MUST** begin 3 bytes from the start and **MUST** contain those fields. The length of `Boot1.bin` **MUST** be exactly 512 bytes. Lastly, the last two bytes **MUST** be `0xAA55`.
+This being the first time running NASM, we'll break down exactly what all this means. The `-f bin` tells NASM that we want a flat binary file, `Boot1.asm` is our assembly code, `-o Boot1.bin` names our output file, and `-l Boot1.lst` is the listing produced.
+
+## Boot1 Overview
+There are number of things about a Boot Sector program that **MUST** be exactly as you see in `Boot1.asm`. Most of these are noted in the code, but we'll cover them again for emphasis. The `BIOS Parameter Block`(BPB) **MUST** begin 3 bytes from the start and **MUST** contain those fields. The length of `Boot1.bin` **MUST** be exactly 512 bytes. Lastly, the last two bytes **MUST** be `0xAA55`.
 
 ⚠️ Warning: Unless you fully understand what you're doing, avoid modifying the BIOS Parameter Block (BPB). It's tightly coupled to how the BIOS interprets the boot sector, and careless changes can break boot compatibility.
+
+Looking at Boot1.lst, go all the way to the bottom. You should see these two lines:
+```
+304 000001F7 00<rep 7h>                  TIMES 510-($-$$)  db 0              ; make boot sector exactly 512 bytes
+305 000001FE 55AA                                          dw 0xAA55         ; Magic Word that makes this a boot sector
+```
 
 ---
 [◀️ Tutorial00](Tutorial00)  [🏠 Tutorial](Tutorial)  [Tutorial02 ▶️](Tutorial02)
