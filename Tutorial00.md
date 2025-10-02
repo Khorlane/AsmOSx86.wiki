@@ -1,5 +1,7 @@
 # Expectations
-It is important to set expectations for AsmOSx86 by telling you what it is **NOT**. AsmOSx86 is **not** a re-write of *nix, **not** innovative, **not** a complete OS, and **not** portable. Another expectation: this tutorial will not attempt to explain everything. With advent of ChatGPT, it is expected that you will go ask it to expound on things that are not explained at all or in a less than satisfactory manner. Or there is the other option of 'googling' it.
+It is important to set expectations for AsmOSx86 by telling you what it is **NOT**. AsmOSx86 is **not** a re-write of *nix, **not** innovative, **not** a complete OS, and **not** portable. Another expectation: this tutorial will not attempt to explain everything. With advent of ChatGPT, it is expected that you will go ask ChatGPT/Copilot/Google/whatever to expound on things that are not explained at all or in a less than satisfactory manner.
+
+You can expect the code to compile cleanly and run as intended. This tutorial walks you through every step, command, and detail needed to get AsmOSx86 up and running.
 
 # Development Environment
 Windows 11, there are a few parts of the tutorial where it matters. But for most part this tutorial is Host OS agnostic.
