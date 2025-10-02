@@ -15,7 +15,9 @@ nasm -f bin Boot1.asm -o Boot1.bin -l Boot1.lst
 ```
 
 ## Boot1 Details
-There are number of things about a Boot Sector program that **MUST** be just as you see in `Boot1.asm`. Most of these are noted in the code, but we'll cover them again for emphasis. The `BIOS Parameter Block` **MUST** begin 3 bytes from the start and **MUST** contain those fields. Unless you really know what, you are doing, don't mess with any of this. The length of `Boot1.bin` **MUST** be exactly 512 bytes. Lastly, the last two bytes **MUST** be `0xAA55`.
+There are number of things about a Boot Sector program that **MUST** be just as you see in `Boot1.asm`. Most of these are noted in the code, but we'll cover them again for emphasis. The `BIOS Parameter Block`(BPB) **MUST** begin 3 bytes from the start and **MUST** contain those fields. The length of `Boot1.bin` **MUST** be exactly 512 bytes. Lastly, the last two bytes **MUST** be `0xAA55`.
+
+⚠️ Warning: Unless you fully understand what you're doing, avoid modifying the BIOS Parameter Block (BPB). It's tightly coupled to how the BIOS interprets the boot sector, and careless changes can break boot compatibility.
 
 ---
 [◀️ Tutorial00](Tutorial00)  [🏠 Tutorial](Tutorial)  [Tutorial02 ▶️](Tutorial02)
