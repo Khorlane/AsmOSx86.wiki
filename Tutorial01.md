@@ -68,7 +68,7 @@ Deep dive into this Magic Word. You will notice in the listing line 305 in the a
 > - Google
 
 ## Boot Sector
-If you want see your boot sector, you can do a hex dump of Boot1.bin using this Powershell command:
+If you want see our carefully crafted, exactly 512 byte boot sector, you can do a hex dump of Boot1.bin using this Powershell command:
 ```
 Format-Hex .\Boot1.bin
 ```
