@@ -17,7 +17,10 @@ You will need something to emulate a real i386 computer. This tutorial uses **Bo
 Another really handy tool is **FreeDOS**, a free software operating system for IBM PC compatible computers. It provides a complete MS-DOS-compatible environment for running legacy software and supporting embedded systems. On the Bochs website is a 10-meg hard disk image which boots into FreeDOS.
 
 # AsmOSx86 Design
-Our hobby OS has a Custom Bootloader, Monolithic Kernel, uses a Flat Memory Model, and a Text Based User Interface. The Bootloader's primary job is to get the kernel loaded and running. So, the startup sequence is: first - the Boot Sector program `boot1`, second - `boot1` loads `boot2`, and third - `boot2` loads `kernel`.  
+Our hobby OS has a Custom 2-Stage Bootloader, Monolithic Kernel, Flat Memory Model, and Text Based User Interface.
+
+# Booting AsmOSx86
+The Bootloader's primary job is to get the kernel loaded and running. So, the startup sequence is: first - the Boot Sector program `boot1`, second - `boot1` loads `boot2`, and third - `boot2` loads `kernel`.  
 
 So how does `boot1` get started? When a PC is powered on, the BIOS (Basic Input/Output System) which is firmware embedded on the motherboard is activated. A key action that the BIOS takes is to find and load our `boot1` program from the `boot sector` which is the first 512 bytes of a storage device.
 
