@@ -5,6 +5,17 @@ In this section we will dive deep into the boot sector program which is a set of
 
 Reminder: The startup sequence is: first - the Boot Sector program boot1, second - boot1 loads boot2, and third - boot2 loads kernel.
 
+## Installing NASM
+<details>
+  <summary>Installing NASM</summary>
+
+First off, in the repo you'll find `nasm.exe` which is version 2.16.02rc1. This all you really need to complete this tutorial. You can confirm the version by opening a terminal window, ensuring you are in the project folder, and issue this command `./nasm -v`.
+
+If want to install the latest and greatest version of NASM, here's some instructions that worked at the time of this writing.
+Navigate to `https://www.nasm.us/` and click on Download (menu at top of the page). Click the release of your choice, find your OS and click it (e.g. wind64) and finally download something like this `nasm-3.00rc18-installer-x64.exe`.
+
+</details>
+
 ## Boot1
 This is the boot sector for **AsmOSx86**. The source code file `Boot1.asm` is available in the repository.
 
