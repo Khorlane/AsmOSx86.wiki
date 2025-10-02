@@ -8,7 +8,7 @@ Windows 11, there are a few parts of the tutorial where it matters. But for most
 i386 was the first Intel 32-bit processor, marking it a significant evolution in the [x86](https://en.wikipedia.org/wiki/X86) microarchitecture. It is the third-generation x86 architecture [microprocessor](https://en.wikipedia.org/wiki/Microprocessor) developed jointly by [AMD](https://en.wikipedia.org/wiki/AMD), [IBM](https://en.wikipedia.org/wiki/IBM) and [Intel](https://en.wikipedia.org/wiki/Intel).
 
 # Design
-Our hobby OS has a Custom 2-Stage Bootloader, Monolithic Kernel, Flat Memory Model, and Text Based User Interface.
+AsmOSx86 features a custom two-stage bootloader and a monolithic kernel built for 32-bit protected mode. It uses a flat memory model and supports virtual memory, preemptive multitasking, and priority-based scheduling. The user interface is entirely text-based, with keyboard-only input for simplicity and control.
 
 # Tools Needed
 This is an overview of the tools needed to build and execute AsmOSx86. As the tutorials progress, there will be more details concerning when and how to use these tools.
