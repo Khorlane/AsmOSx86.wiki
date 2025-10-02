@@ -8,7 +8,7 @@ The code in Boot1 and Boot2 relies heavily on BIOS Interrupts, the primary one b
 ## Booter
 The first thing the code doses is a jump to `Booter` which does some initialization, displays a message, loads the root directory table, and tries to find our Stage2Name which is Boot2.bin via the `FindFat` loop. This loop exits when the file is found via this instruction: `je    LoadFat`.
 
-The LoadFat code block gathers needed information needed to read Boot2.bin into memory and falls through to the Load Stage 2 section. Here the memory address where we are going put our Stage 2 code is set and we fall into `LoadStage2` where we actually start loading Boot2.bin into memory sector by sector, until `jb    LoadStage2` falls through to the next instruction (instead of looping back to `LoadStage2`). This fall through occurs when EOF on Boot2.bin is reached.
+The LoadFat code block gathers information needed to read Boot2.bin into memory and falls through to the Load Stage 2 section. Here the memory address where we are going put our Stage 2 code is set and we fall into `LoadStage2` where we actually start loading Boot2.bin into memory sector by sector, until `jb    LoadStage2` falls through to the next instruction (instead of looping back to `LoadStage2`). This fall through occurs when EOF on Boot2.bin is reached.
 
 Now that Boot2.bin is in memory, we print a message, wait for a keypress, and jump to our Stage 2 code. Here's the somewhat strange code that gets us to Stage 2.
 ```
