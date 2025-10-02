@@ -17,6 +17,8 @@ Now that Boot2.bin is in memory, we print a message, wait for a keypress, and ju
     retf                                ;   and poof, we're executing our Stage 2 code!
 ```
 
+## Stage 2
+Stage 2 will load our kernel, but before we jump into Stage 2, let's actually see Stage 1 working. The next section will walk you through the steps to get Stage 1. You will be rewarded with two messages: **AsmOSx86 v0.0.1 Stage 1** and **Hit Enter, Jump to Stage 2** 🎉
 
 ---
 ◀️ [Tutorial01](Tutorial01)  [🏠 Tutorial](Tutorial)  [Tutorial03 ▶️](Tutorial03)
