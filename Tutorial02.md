@@ -10,7 +10,7 @@ The first thing the code doses is a jump to `Booter` which does some initializat
 
 The LoadFat code block gathers needed information to actually start reading `Boot2.bin` into memory. Now we actually start loading `Boot2.bin` into memory until `jb    LoadStage2` falls through to the next instruction instead of looping back to `LoadStage2`. This fall through occurs when EOF on Boot2.bin is reached.
 
-Now that Boot2.bin is in memory, we print a message, wait a keypress, and jump to our Stage 2 code. Here's somewhat strange code that gets us to Stage 2.
+Now that Boot2.bin is in memory, we print a message, wait a keypress, and jump to our Stage 2 code. Here's the somewhat strange code that gets us to Stage 2.
 ```
     push  word 0x0050                   ; Jump to our Stage 2 code that we put at 0050:0000
     push  word 0x0000                   ;   by using a Far Return which pops IP(0h) then CS(50h)
