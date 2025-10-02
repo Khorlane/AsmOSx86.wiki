@@ -16,6 +16,9 @@ Navigate to `https://www.nasm.us/` and click on Download (menu at top of the pag
 
 </details>
 
+> ⚠️ **Caution:**  
+> Always be careful when downloading and installing software from the internet. Stick to official sources or trusted repositories to avoid malware, corrupted files, or malicious installers. Never run executables from unknown origins, and verify checksums when available. Your system’s security — and your project’s integrity — depend on it.
+
 ## Boot1
 This is the boot sector for **AsmOSx86**. The source code file `Boot1.asm` is available in the repository.
 
