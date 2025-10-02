@@ -65,7 +65,14 @@ This is the incantation for ensuring that `Boot1.bin` is **EXACTLY** 512 bytes l
 Deep dive into this Magic Word. You will notice in the listing line 305 in the above snippet, we have `dw 0xAA55`, but on the left you see `000001FE 55AA`. To save you some time, Here's the google explanation:
 
 >"The boot sector signature is 0xAA55, which is read as two separate bytes: 0x55 at byte offset 0x1FE and 0xAA at byte offset 0x1FF within the 512-byte boot sector. The confusion between 0xAA55 and 0x55AA arises from endianness; the little-endian x86 architecture stores the 0x55 byte first and the 0xAA byte second, but when expressed as a 16-bit word, it is written as 0xAA55."
-> Google
+> - Google
+
+## Boot Sector
+If you want see your boot sector, you can do a hex dump of Boot1.bin using this Powershell command:
+```
+Format-Hex .\Boot1.bin
+```
+
 
 ---
 [◀️ Tutorial00](Tutorial00)  [🏠 Tutorial](Tutorial)  [Tutorial02 ▶️](Tutorial02)
