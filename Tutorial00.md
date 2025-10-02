@@ -26,7 +26,7 @@ The Bootloader's primary job is to get the kernel loaded and running. So, the st
 
 So how does `boot1` get started? When a PC is powered on, the BIOS (Basic Input/Output System) which is firmware embedded on the motherboard is activated. A key action that the BIOS takes is to find and load our `boot1` program from the `boot sector` which is the first 512 bytes of a storage device.
 
-Don't forget, as we dive deeper into the technical jargon of OSDEV, if you see something that is not explained in-depth or you are unsure of your understanding, google it or ask ChatGPT. 
+We'll dive deep into the Boot Sector program in the next two sections of the tutorial.
 
 ---
 [◀️ Tutorial00](Tutorial00)  [🏠 Tutorial](Tutorial)  [Tutorial01 ▶️](Tutorial01)
