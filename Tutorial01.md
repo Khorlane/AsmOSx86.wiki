@@ -1,4 +1,9 @@
-# Boot1 - The Boot Sector
+# The Boot Sector
+
+## Introduction
+In this section we will dive deep into the boot sector program which is a set of instructions located in the first sector of a storage device (like a hard drive or floppy) that is responsible for starting a computer's operating system (OS). This is our stage 1 bootloader which sole purpose is load our stage 2 bootloader
+
+## Boot1
 
 This is the boot sector for **AsmOSx86**. The source code file `Boot1.asm` is available in the repository.
 
