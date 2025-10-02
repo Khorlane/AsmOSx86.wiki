@@ -21,7 +21,7 @@ You will need something to emulate a real i386 computer. This tutorial uses **Bo
 
 Another really handy tool is **FreeDOS**, a free software operating system for IBM PC compatible computers. It provides a complete MS-DOS-compatible environment for running legacy software and supporting embedded systems. On the Bochs website is a 10-meg hard disk image which boots into FreeDOS.
 
-DOSBox is an emulator that recreates a MS-DOS compatible environment. You might wonder why have two MS-DOS environments. All will be made clear as you progress through the tutorial.
+**DOSBox** is an emulator that recreates a MS-DOS compatible environment. You might wonder why have two MS-DOS environments. All will be made clear as you progress through the tutorial.
 
 Lastly, an editor to view the assembly code. If you have Visual Studio Code, clone the repo, and double click on `AsmOSx86.code-workspace` you can view and edit the code. **BUT** be clear, this is not required, you can use any editor.
 
