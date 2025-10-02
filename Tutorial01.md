@@ -33,8 +33,12 @@ This being the first time running NASM, we'll break down exactly what all this m
 ## Boot1 Overview
 There are number of things about a Boot Sector program that **MUST** be exactly as you see in `Boot1.asm`. Most of these are noted in the code, but we'll cover them again for emphasis. The `BIOS Parameter Block`(BPB) **MUST** begin 3 bytes from the start and **MUST** contain those fields. The length of `Boot1.bin` **MUST** be exactly 512 bytes. Lastly, the last two bytes **MUST** be `0xAA55`.
 
+### BPB
+This block of code starts with `OEM` which is technically not part of the BPB. There numerous diatribes concerning this field on the web. For our purposes we stick `AsmOSx86` in OEM, which fits in the 8-byte field perfectly. The block ends with `VolumeLabel` and `FileSystem`. In VolumeLabel we again stick `AsmOSx86` in there, but this time with three blanks after it, because VolumneLabel must be exactly 11 bytes. Lastly, FileSystem is set to `FAT12` with 3 blanks after it. VolumeLabel and FileSystem are both descriptive and don't seem break anything if changed.
+
 ⚠️ Warning: Unless you fully understand what you're doing, avoid modifying the BIOS Parameter Block (BPB). It's tightly coupled to how the BIOS interprets the boot sector, and careless changes can break boot compatibility.
 
+### Magic Word
 Looking at Boot1.lst, go all the way to the bottom. You should see these two lines:
 ```
 304 000001F7 00<rep 7h>                  TIMES 510-($-$$)  db 0              ; make boot sector exactly 512 bytes
