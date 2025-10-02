@@ -7,6 +7,9 @@ Windows 11, there are a few parts of the tutorial where it matters. But for most
 # Target Environment
 i386 was the first Intel 32-bit processor, marking it a significant evolution in the [x86](https://en.wikipedia.org/wiki/X86) microarchitecture. It is the third-generation x86 architecture [microprocessor](https://en.wikipedia.org/wiki/Microprocessor) developed jointly by [AMD](https://en.wikipedia.org/wiki/AMD), [IBM](https://en.wikipedia.org/wiki/IBM) and [Intel](https://en.wikipedia.org/wiki/Intel).
 
+# AsmOSx86 Design
+Our hobby OS has a Custom 2-Stage Bootloader, Monolithic Kernel, Flat Memory Model, and Text Based User Interface.
+
 # Tools Needed
 This is an overview of the tools needed to build and execute AsmOSx86. As the tutorials progress, there will be more details concerning when and how to use these tools.
 
@@ -15,9 +18,6 @@ You're probably surprised to find that you will need an assembler! 😆 This tut
 You will need something to emulate a real i386 computer. This tutorial uses **Bochs**, a highly portable open-source IA-32 (x86) PC emulator written in C++, that runs on most popular platforms. It includes emulation of the Intel x86 CPU, common I/O devices, and a custom BIOS.
 
 Another really handy tool is **FreeDOS**, a free software operating system for IBM PC compatible computers. It provides a complete MS-DOS-compatible environment for running legacy software and supporting embedded systems. On the Bochs website is a 10-meg hard disk image which boots into FreeDOS.
-
-# AsmOSx86 Design
-Our hobby OS has a Custom 2-Stage Bootloader, Monolithic Kernel, Flat Memory Model, and Text Based User Interface.
 
 # Booting AsmOSx86
 The Bootloader's primary job is to get the kernel loaded and running. So, the startup sequence is: first - the Boot Sector program `boot1`, second - `boot1` loads `boot2`, and third - `boot2` loads `kernel`.  
