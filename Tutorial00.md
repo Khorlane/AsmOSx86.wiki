@@ -13,13 +13,17 @@ i386 was the first Intel 32-bit processor, marking it a significant evolution in
 AsmOSx86 features a custom two-stage bootloader and a monolithic kernel built for 32-bit protected mode. It uses a flat memory model and supports virtual memory, preemptive multitasking, and priority-based scheduling. The user interface is entirely text-based, with keyboard-only input for simplicity and control.
 
 # Tools Needed
-This is an overview of the tools needed to build and execute AsmOSx86. As the tutorials progress, there will be more details concerning when and how to use these tools.
+This section provides an overview of the tools required to build and run AsmOSx86. As you progress through the tutorials, each tool will be introduced just-in-time — with guidance on where to find it, how to install it, and how to use it effectively
 
 You're probably surprised to find that you will need an assembler! 😆 This tutorial uses **NASM** to generate flat binary files meaning that they consist solely of the compiled machine instructions and data, directly representing the program's memory image.
 
 You will need something to emulate a real i386 computer. This tutorial uses **Bochs**, a highly portable open-source IA-32 (x86) PC emulator written in C++, that runs on most popular platforms. It includes emulation of the Intel x86 CPU, common I/O devices, and a custom BIOS.
 
 Another really handy tool is **FreeDOS**, a free software operating system for IBM PC compatible computers. It provides a complete MS-DOS-compatible environment for running legacy software and supporting embedded systems. On the Bochs website is a 10-meg hard disk image which boots into FreeDOS.
+
+DOSBox is an emulator that recreates a MS-DOS compatible environment. You might wonder why have two MS-DOS environments. All will be made clear as you progress through the tutorial.
+
+Lastly, an editor to view the assembly code. If you have Visual Studio Code, clone the repo, and double click on `AsmOSx86.code-workspace` you can view and edit the code. **BUT** be clear, this is not required, you can use any editor.
 
 # Booting AsmOSx86
 The Bootloader's primary job is to get the kernel loaded and running. So, the startup sequence is: first - the Boot Sector program `boot1`, second - `boot1` loads `boot2`, and third - `boot2` loads `kernel`.  
