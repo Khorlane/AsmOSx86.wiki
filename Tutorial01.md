@@ -1,3 +1,8 @@
+---
+[◀️ Tutorial00](Tutorial00)  [🏠 Tutorial](Tutorial)  [Tutorial02 ▶️](Tutorial02)
+
+---
+
 # The Boot Sector
 
 ## Introduction
@@ -72,7 +77,6 @@ If you want see our carefully crafted, exactly 512 byte boot sector, you can do 
 ```
 Format-Hex .\Boot1.bin
 ```
-
 
 ---
 [◀️ Tutorial00](Tutorial00)  [🏠 Tutorial](Tutorial)  [Tutorial02 ▶️](Tutorial02)
