@@ -1,3 +1,8 @@
+---
+[◀️ Tutorial00](Tutorial00)  [🏠 Tutorial](Tutorial)  [Tutorial01 ▶️](Tutorial01)
+
+---
+
 # Expectations
 It is important to set expectations for AsmOSx86 by telling you what it is **NOT**. AsmOSx86 is **not** a re-write of *nix, **not** innovative, **not** a complete OS, and **not** portable. Another expectation: this tutorial will not attempt to explain everything. With advent of ChatGPT, it is expected that you will go ask ChatGPT/Copilot/Google/whatever to expound on things that are not explained at all or in a less than satisfactory manner.
 
