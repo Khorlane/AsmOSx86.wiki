@@ -44,7 +44,7 @@ This block of code starts with `OEM` which is technically not part of the BPB. T
 ⚠️ Warning: Unless you fully understand what you're doing, avoid modifying the BIOS Parameter Block (BPB). It's tightly coupled to how the BIOS interprets the boot sector, and careless changes can break boot compatibility.
 
 ### The Code
-Between the BPB and the Magic Word is `The Code` which loads `Boot2.bin` into memory and then jumps to the loaded stage 2 code. We'll walk through the Boot1.asm code (Stage 1) in the next section of the tutorial.
+Between the BPB and the Magic Word is the code which loads `Boot2.bin` into memory and then jumps to the loaded stage 2 code. We'll walk through the Boot1.asm code (Stage 1) in the next section of the tutorial.
 
 ### Magic Word
 Take a look at Boot1.asm, go all the way to the bottom. You should see these two lines:
