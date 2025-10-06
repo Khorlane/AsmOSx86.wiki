@@ -1,3 +1,16 @@
 ---
-
 ◀️ [Tutorial02](Tutorial02)  [🏠 Tutorial](Tutorial)  [Tutorial04 ▶️](Tutorial04)
+
+---
+
+# Bootloader Stage 1
+In the previous tutorial, we used Boot1.asm to create Boot1.bin which is our Stage 1 bootloader. In this tutorial, we will walk through the steps required to actually see our Stage 1 bootloader in action. There are a number of steps involved that might seem somewhat disjointed, so we'll break it down into byte size chunks. We'll be using the Bochs emulator to pretend that we have an i386 architecture machine with a floppy drive as our boot device. The chunks are:
+* Prepare a floppy disk
+* Write the boot sector
+* Fire it up!
+
+
+---
+◀️ [Tutorial02](Tutorial02)  [🏠 Tutorial](Tutorial)  [Tutorial04 ▶️](Tutorial04)
+
+---
