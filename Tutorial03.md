@@ -10,11 +10,13 @@ In the previous tutorial, we used Boot1.asm to create Boot1.bin which is our Sta
 * Fire it up!
 
 # Prepare Floppy
-Create a floppy image via a command window using this command
+Create a floppy image by executing this command which will create the equivalent of a 1.44 MB floppy disk.
 ```
 fsutil file createnew floppy.img 1474560
 ```
 One last time, you will not be told every move to make. In this case, it is assumed you either know what a command window is and how to use it _**or**_ you will use ChatGPT/Google to figure it out.
+
+Now you have an imaginary floppy disk with nothing on it. It is not even formatted.
 
 ---
 ◀️ [Tutorial02](Tutorial02)  [🏠 Tutorial](Tutorial)  [Tutorial04 ▶️](Tutorial04)
