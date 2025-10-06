@@ -10,7 +10,11 @@ In the previous tutorial, we used Boot1.asm to create Boot1.bin which is our Sta
 * Fire it up!
 
 # Prepare Floppy
-
+Create a floppy image via a command window using this command
+```
+fsutil file createnew floppy.img 1474560
+```
+One last time, you will not be told every move to make. In this case, it is assumed you either know what a command window is and how to use it _**or**_ you will use ChatGPT/Google to figure it out.
 
 ---
 ◀️ [Tutorial02](Tutorial02)  [🏠 Tutorial](Tutorial)  [Tutorial04 ▶️](Tutorial04)
