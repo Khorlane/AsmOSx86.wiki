@@ -15,7 +15,7 @@ Create a floppy image by executing this command which will create the equivalent
 ```
 fsutil file createnew floppy.img 1474560
 ```
-One last time, you will not be told every move to make. In this case, it is assumed you either know what a command window is and how to use it _**or**_ you will use ChatGPT/Google to figure it out.
+One last time, you will not be told every move to make, everything will not be explained. In this case, it is assumed you either know what a command window is and how to use it _**or**_ you will use ChatGPT/Google to figure it out. If you don't know what a **floppy** is, go figure it out and then come back here.
 
 Now you have an imaginary floppy disk with nothing on it. It is not even formatted.
 
