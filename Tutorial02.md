@@ -6,7 +6,7 @@
 # Boot1 - The Code
 
 ## Introduction
-Now we will examine the boot sector code, Stage 1. Remember that the _sole_ purpose of Stage 1 is to load `Boot2.bin`(Stage 2) and which in turn loads our kernel. We will not be reviewing the code line by line but attempt to give a good idea of what the various code blocks are trying to accomplish.
+Now we will examine the boot sector code, Stage 1. Remember that the _sole_ purpose of Stage 1 is to load `Boot2.bin`(Stage 2), which in turn loads our kernel. We will not be reviewing the code line by line but attempt to give a good idea of what the various code blocks are trying to accomplish.
 
 The code in Boot1 and Boot2 relies heavily on BIOS Interrupts, the primary one being INT 13h - disk read.
 
