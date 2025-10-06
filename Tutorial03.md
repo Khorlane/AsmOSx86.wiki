@@ -9,6 +9,8 @@ In the previous tutorial, we used Boot1.asm to create Boot1.bin which is our Sta
 * Write the boot sector
 * Fire it up!
 
+# Prepare Floppy
+
 
 ---
 ◀️ [Tutorial02](Tutorial02)  [🏠 Tutorial](Tutorial)  [Tutorial04 ▶️](Tutorial04)
