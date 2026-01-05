@@ -25,6 +25,7 @@ The preference is to NOT abbreviate, but instead spell it out. For example, `Hea
 | Hex          | Hexidecimal |
 | Mem          | Memory      |
 | Msg          | Message     |
+| Ofs          | Offset      |
 | Str          | String      |
 | Sz           | Size        |
 | Tot          | Total       |
