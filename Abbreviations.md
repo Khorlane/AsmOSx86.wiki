@@ -5,6 +5,7 @@ For organizational and readability reasons AsmOSx86 has a standard set of prefix
 As one might suspect, these are placed first, in order to indicate a type or a group of tightly couple components.
 | Prefix    | Meaning              |
 | ----------| ---------------------|
+| Cn        | Console              |
 | Kb        | Keyboard Driver      |
 | Tv        | Text Video Driver    |
 | Mm        | Memory Management    |
